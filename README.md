@@ -2,6 +2,8 @@
 
 浏览器回合制游戏 Demo。玩家决定锚点和训练方向，宠物根据当前状态及已学权重自主出招。
 
+[在浏览器中试玩](https://yjhasd.github.io/synapse-arena/)
+
 ## 本地启动
 
 安装 Git 和 Node.js 22 后，在 PowerShell 中运行以下命令，然后在浏览器打开 [http://127.0.0.1:4173](http://127.0.0.1:4173)。
